@@ -1,0 +1,890 @@
+{
+  "users": [
+    {
+      "name": "Dr. Kavitha Nair",
+      "email": "admin@ecoguardian.org",
+      "passwordHash": "$2b$10$COpSE8of3vjpHZIM4FBTG.Kr2QvwlRScTPJ1ODfvvx15WUF/6WiZG",
+      "role": "admin",
+      "zone": "Bellandur Watershed",
+      "_id": "6ae75530b56ff21beecf44fd",
+      "createdAt": "2026-11-01T15:05:20.923Z",
+      "updatedAt": "2026-11-01T15:05:20.923Z"
+    },
+    {
+      "name": "Arjun Menon",
+      "email": "citizen@ecoguardian.org",
+      "passwordHash": "$2b$10$pHlw9beo3RGAsFO2AXJ04ez0oEIE1mEYW27aG3N/uoRzleR6ydOBy",
+      "role": "citizen",
+      "zone": "Hebbal Lake Corridor",
+      "_id": "6ae75530b56ff21beecf44fe",
+      "createdAt": "2026-11-01T15:05:20.931Z",
+      "updatedAt": "2026-11-01T15:05:20.931Z"
+    },
+    {
+      "name": "Nandini Rao",
+      "email": "citizen.e2e.37539@test.ecoguardian.local",
+      "passwordHash": "$2b$10$qRTg8whUy1N2INLQu4bTCeVh/hCERMiR/.CDtyTqWB6H82eKORmBq",
+      "role": "citizen",
+      "zone": "Bellandur Watershed",
+      "_id": "6ae75d768552b752b4d432f9",
+      "createdAt": "2026-11-01T15:40:38.008Z",
+      "updatedAt": "2026-11-01T15:40:38.008Z"
+    }
+  ],
+  "complaints": [
+    {
+      "complaintId": "EG-2026-1001",
+      "citizenId": "6ae75530b56ff21beecf44fe",
+      "citizenName": "Arjun Menon",
+      "title": "Persistent chemical foam accumulation along Bellandur spillway channel",
+      "description": "Thick white froth and pungent odor observed along the eastern spillway channel after morning discharge. Froth rises over the culvert barrier and blows onto the adjacent service road.",
+      "category": "Water Pollution",
+      "locationName": "Bellandur Eastern Spillway, Outer Ring Corridor",
+      "zone": "Bellandur Watershed",
+      "coordinates": {
+        "lat": 12.9304,
+        "lng": 77.6784
+      },
+      "imageUrl": "/src/assets/images/field_water_sampling_1793544447501.jpg",
+      "priority": "Critical",
+      "status": "Action in Progress",
+      "assignedDepartment": "Watershed & Hydrology Unit",
+      "aiAssessment": {
+        "classifiedCategory": "Water Pollution",
+        "confidenceLevel": "High",
+        "confidenceScore": 91,
+        "preliminaryPriority": "Critical",
+        "analysisMethod": "rule_based_fallback",
+        "suggestedActions": [
+          "Collect grab water samples for laboratory pH, Dissolved Oxygen, and surfactant testing",
+          "Inspect upstream stormwater outfalls and industrial discharge points"
+        ],
+        "disclaimer": "Preliminary classification based on reported surface foaming cues; laboratory chemical analysis required."
+      },
+      "verificationNotes": "",
+      "statusUpdateRequested": false,
+      "dataOrigin": "demonstration",
+      "_id": "6ae75530b56ff21beecf44ff",
+      "createdAt": "2026-07-29T15:05:20.932Z",
+      "updatedAt": "2026-07-29T15:05:20.932Z"
+    },
+    {
+      "complaintId": "EG-2026-1002",
+      "citizenId": "6ae75530b56ff21beecf44fe",
+      "citizenName": "Arjun Menon",
+      "title": "Untreated sewage inflow and dead fish spotted near Bellandur inlet gate",
+      "description": "Discolored dark grey wastewater entering through storm drain #4 near the western inlet gate, accompanied by dead fish along the reed bank.",
+      "category": "Water Pollution",
+      "locationName": "Bellandur West Inlet Gate 4",
+      "zone": "Bellandur Watershed",
+      "coordinates": {
+        "lat": 12.9342,
+        "lng": 77.6698
+      },
+      "imageUrl": "/src/assets/images/field_water_sampling_1793544447501.jpg",
+      "priority": "Critical",
+      "status": "Assigned to Department",
+      "assignedDepartment": "Watershed & Hydrology Unit",
+      "aiAssessment": {
+        "classifiedCategory": "Water Pollution",
+        "confidenceLevel": "High",
+        "confidenceScore": 89,
+        "preliminaryPriority": "Critical",
+        "analysisMethod": "rule_based_fallback",
+        "suggestedActions": [
+          "Measure Dissolved Oxygen (DO) and ammonia levels immediately",
+          "Divert bypassed sewage inflow to nearest STP interception chamber"
+        ],
+        "disclaimer": "Preliminary assessment; field dissolved oxygen probe verification required."
+      },
+      "verificationNotes": "",
+      "statusUpdateRequested": false,
+      "dataOrigin": "demonstration",
+      "_id": "6ae75530b56ff21beecf4502",
+      "createdAt": "2026-08-25T15:05:20.932Z",
+      "updatedAt": "2026-08-25T15:05:20.932Z"
+    },
+    {
+      "complaintId": "EG-2026-1003",
+      "citizenId": "6ae75530b56ff21beecf44fe",
+      "citizenName": "Arjun Menon",
+      "title": "Plastic and mixed industrial packaging waste dumped along wetland buffer",
+      "description": "Large mounds of shredded plastic film, discarded packaging sacks, and construction rubble dumped overnight inside the 30-meter wetland buffer zone.",
+      "category": "Waste Pollution",
+      "locationName": "Bellandur Bund Service Track",
+      "zone": "Bellandur Watershed",
+      "coordinates": {
+        "lat": 12.9288,
+        "lng": 77.6745
+      },
+      "imageUrl": "",
+      "priority": "High",
+      "status": "Under Review",
+      "assignedDepartment": "Municipal Solid Waste Division",
+      "aiAssessment": {
+        "classifiedCategory": "Waste Pollution",
+        "confidenceLevel": "Moderate",
+        "confidenceScore": 78,
+        "preliminaryPriority": "High",
+        "analysisMethod": "rule_based_fallback",
+        "suggestedActions": [
+          "Deploy segregated solid-waste clearance vehicle before rainfall washes debris into channel",
+          "Install physical bollards along wetland bund access point"
+        ],
+        "disclaimer": "Preliminary triage suggestion based on reported dumping observation."
+      },
+      "verificationNotes": "",
+      "statusUpdateRequested": false,
+      "dataOrigin": "demonstration",
+      "_id": "6ae75530b56ff21beecf4505",
+      "createdAt": "2026-09-18T15:05:20.932Z",
+      "updatedAt": "2026-09-18T15:05:20.932Z"
+    },
+    {
+      "complaintId": "EG-2026-1004",
+      "citizenId": "6ae75530b56ff21beecf44fe",
+      "citizenName": "Arjun Menon",
+      "title": "Dense black smoke plume from unauthorized nighttime scrap burning",
+      "description": "Thick black smoke and acrid rubber/wire burning smell rising from vacant plot behind Phase 2 industrial estate between 6 PM and 9 PM.",
+      "category": "Air Pollution",
+      "locationName": "Peenya Phase II Cross Road 7",
+      "zone": "Peenya Industrial Belt",
+      "coordinates": {
+        "lat": 13.0285,
+        "lng": 77.5197
+      },
+      "imageUrl": "",
+      "priority": "Critical",
+      "status": "Verified",
+      "assignedDepartment": "Air Quality Control Board",
+      "aiAssessment": {
+        "classifiedCategory": "Air Pollution",
+        "confidenceLevel": "High",
+        "confidenceScore": 88,
+        "preliminaryPriority": "Critical",
+        "analysisMethod": "rule_based_fallback",
+        "suggestedActions": [
+          "Dispatch evening enforcement patrol to halt open cable/scrap combustion",
+          "Compare downwind PM2.5 spike logs from Peenya monitoring station"
+        ],
+        "disclaimer": "Preliminary assessment; ambient particulate concentration requires sensor verification."
+      },
+      "verificationNotes": "",
+      "statusUpdateRequested": false,
+      "dataOrigin": "demonstration",
+      "_id": "6ae75530b56ff21beecf4508",
+      "createdAt": "2026-09-26T15:05:20.932Z",
+      "updatedAt": "2026-09-26T15:05:20.932Z"
+    },
+    {
+      "complaintId": "EG-2026-1005",
+      "citizenId": "6ae75530b56ff21beecf44fe",
+      "citizenName": "Arjun Menon",
+      "title": "Unfiltered boiler stack soot emission coating nearby residential roofs",
+      "description": "Continuous dark grey soot emission from small foundry chimney causing fine ash deposition on adjacent street trees and balconies.",
+      "category": "Air Pollution",
+      "locationName": "Peenya 4th Main Industrial Sector",
+      "zone": "Peenya Industrial Belt",
+      "coordinates": {
+        "lat": 13.0318,
+        "lng": 77.5152
+      },
+      "imageUrl": "",
+      "priority": "High",
+      "status": "Assigned to Department",
+      "assignedDepartment": "Air Quality Control Board",
+      "aiAssessment": {
+        "classifiedCategory": "Air Pollution",
+        "confidenceLevel": "Moderate",
+        "confidenceScore": 81,
+        "preliminaryPriority": "High",
+        "analysisMethod": "rule_based_fallback",
+        "suggestedActions": [
+          "Audit stack scrubber compliance and emission logbooks at facility"
+        ],
+        "disclaimer": "Preliminary triage output; stack emission audit required."
+      },
+      "verificationNotes": "",
+      "statusUpdateRequested": false,
+      "dataOrigin": "demonstration",
+      "_id": "6ae75530b56ff21beecf450b",
+      "createdAt": "2026-10-11T15:05:20.932Z",
+      "updatedAt": "2026-10-11T15:05:20.932Z"
+    },
+    {
+      "complaintId": "EG-2026-1006",
+      "citizenId": "6ae75530b56ff21beecf44fe",
+      "citizenName": "Arjun Menon",
+      "title": "Unauthorized felling of four mature rain trees along greenway corridor",
+      "description": "Four healthy mature rain trees cut down early morning without public forestry notice board; Fresh stumps and sawn branches stacked near footpath.",
+      "category": "Vegetation Loss",
+      "locationName": "Cubbon Park Northern Perimeter Link",
+      "zone": "Cubbon Canopy Zone",
+      "coordinates": {
+        "lat": 12.9779,
+        "lng": 77.5952
+      },
+      "imageUrl": "/src/assets/images/urban_air_canopy_1793544447455.jpg",
+      "priority": "High",
+      "status": "Resolved",
+      "assignedDepartment": "Forestry & Urban Canopy Dept",
+      "aiAssessment": {
+        "classifiedCategory": "Vegetation Loss",
+        "confidenceLevel": "High",
+        "confidenceScore": 86,
+        "preliminaryPriority": "High",
+        "analysisMethod": "rule_based_fallback",
+        "suggestedActions": [
+          "Verify tree-felling permit registry with Urban Tree Officer",
+          "Enforce 1:10 native sapling compensatory planting order"
+        ],
+        "disclaimer": "Preliminary triage suggestion."
+      },
+      "verificationNotes": "",
+      "statusUpdateRequested": false,
+      "dataOrigin": "demonstration",
+      "_id": "6ae75530b56ff21beecf450e",
+      "createdAt": "2026-10-17T15:05:20.932Z",
+      "updatedAt": "2026-10-17T15:05:20.932Z"
+    },
+    {
+      "complaintId": "EG-2026-1007",
+      "citizenId": "6ae75530b56ff21beecf44fe",
+      "citizenName": "Arjun Menon",
+      "title": "Severe stormwater culvert blockage and knee-deep road waterlogging",
+      "description": "Primary storm drain grate choked with silt and plastic debris, causing stagnant water accumulation across 150 meters of low-lying arterial junction after moderate rain.",
+      "category": "Flooding & Waterlogging",
+      "locationName": "Koramangala 4th Block Storm Drain Sluice",
+      "zone": "Koramangala Floodplain",
+      "coordinates": {
+        "lat": 12.9352,
+        "lng": 77.6245
+      },
+      "imageUrl": "",
+      "priority": "High",
+      "status": "Action in Progress",
+      "assignedDepartment": "Stormwater & Flood Response",
+      "aiAssessment": {
+        "classifiedCategory": "Flooding & Waterlogging",
+        "confidenceLevel": "High",
+        "confidenceScore": 87,
+        "preliminaryPriority": "High",
+        "analysisMethod": "rule_based_fallback",
+        "suggestedActions": [
+          "Clear culvert grate obstruction and deploy suction desilting unit",
+          "Monitor downstream Rajakaluve water level gauge"
+        ],
+        "disclaimer": "Preliminary assessment based on citizen field report."
+      },
+      "verificationNotes": "",
+      "statusUpdateRequested": false,
+      "dataOrigin": "demonstration",
+      "_id": "6ae75530b56ff21beecf4511",
+      "createdAt": "2026-10-23T15:05:20.932Z",
+      "updatedAt": "2026-10-23T15:05:20.932Z"
+    },
+    {
+      "complaintId": "EG-2026-1008",
+      "citizenId": "6ae75530b56ff21beecf44fe",
+      "citizenName": "Arjun Menon",
+      "title": "Recurring stormwater overflow near Koramangala valley drain curve",
+      "description": "Broken retaining edge and accumulated plastic bottles restricting channel flow, triggering street waterlogging even during brief showers.",
+      "category": "Flooding & Waterlogging",
+      "locationName": "Koramangala Valley Drain Sector 3",
+      "zone": "Koramangala Floodplain",
+      "coordinates": {
+        "lat": 12.9319,
+        "lng": 77.6281
+      },
+      "imageUrl": "",
+      "priority": "Moderate",
+      "status": "Under Review",
+      "assignedDepartment": "Stormwater & Flood Response",
+      "aiAssessment": {
+        "classifiedCategory": "Flooding & Waterlogging",
+        "confidenceLevel": "Moderate",
+        "confidenceScore": 76,
+        "preliminaryPriority": "Moderate",
+        "analysisMethod": "rule_based_fallback",
+        "suggestedActions": [
+          "Install trash-trap screen upstream of curve and repair masonry wall"
+        ],
+        "disclaimer": "Preliminary assessment based on citizen field report."
+      },
+      "verificationNotes": "",
+      "statusUpdateRequested": false,
+      "dataOrigin": "demonstration",
+      "_id": "6ae75530b56ff21beecf4514",
+      "createdAt": "2026-10-28T15:05:20.932Z",
+      "updatedAt": "2026-10-28T15:05:20.932Z"
+    },
+    {
+      "complaintId": "EG-2026-1009",
+      "citizenId": "6ae75530b56ff21beecf44fe",
+      "citizenName": "Arjun Menon",
+      "title": "Construction debris and plastic waste dumped along Hebbal lake feeder",
+      "description": "Uncollected sacks of commercial waste and broken tiles narrowing the feeder channel bank near Hebbal flyover loop.",
+      "category": "Waste Pollution",
+      "locationName": "Hebbal Feeder Canal East Bank",
+      "zone": "Hebbal Lake Corridor",
+      "coordinates": {
+        "lat": 13.0458,
+        "lng": 77.5912
+      },
+      "imageUrl": "",
+      "priority": "Moderate",
+      "status": "Resolved",
+      "assignedDepartment": "Municipal Solid Waste Division",
+      "aiAssessment": {
+        "classifiedCategory": "Waste Pollution",
+        "confidenceLevel": "Moderate",
+        "confidenceScore": 79,
+        "preliminaryPriority": "Moderate",
+        "analysisMethod": "rule_based_fallback",
+        "suggestedActions": [
+          "Clear dumped construction rubble and restore embankment slope"
+        ],
+        "disclaimer": "Preliminary triage suggestion."
+      },
+      "verificationNotes": "",
+      "statusUpdateRequested": false,
+      "dataOrigin": "demonstration",
+      "_id": "6ae75530b56ff21beecf4517",
+      "createdAt": "2026-10-30T15:05:20.932Z",
+      "updatedAt": "2026-10-30T15:05:20.932Z"
+    }
+  ],
+  "complaintImages": [
+    {
+      "complaintId": "",
+      "url": "/uploads/eg_1793547638037_a432089a.png",
+      "publicId": "eg_1793547638037_a432089a.png",
+      "storageProvider": "local",
+      "originalFilename": "watershed_foam.png",
+      "mimeType": "image/png",
+      "sizeBytes": 70,
+      "uploadedBy": "6ae75d768552b752b4d432f9",
+      "_id": "6ae75d768552b752b4d432fa",
+      "createdAt": "2026-11-01T15:40:38.037Z",
+      "updatedAt": "2026-11-01T15:40:38.037Z"
+    }
+  ],
+  "aiDetections": [
+    {
+      "detectionId": "AID-610188-700",
+      "userId": "guest",
+      "complaintId": "",
+      "sourceType": "standalone_lab",
+      "imageUrl": "",
+      "inputDescription": "Thick black smoke from open plastic burning near river drain",
+      "analysisMethod": "rule_based_fallback",
+      "isReliablyClassified": true,
+      "classifiedCategory": "Air Pollution",
+      "confidenceLevel": "Moderate",
+      "confidenceScore": 82,
+      "preliminaryPriority": "High",
+      "environmentalIndicators": [
+        "Visible airborne particulate plume or combustion smoke reported",
+        "Potential localized elevation in suspended particulate matter (PM2.5 / PM10)",
+        "Combustion or industrial emission source keywords matched"
+      ],
+      "possibleImpact": "May degrade neighborhood air quality, reduce visibility, and irritate respiratory pathways for nearby residents if emissions persist.",
+      "riskAssessmentSummary": "Explicit Rule-Based Heuristic Assessment: Matched Air Pollution keyword signatures with preliminary high priority. Requires human verifier review.",
+      "recommendedActions": [
+        "Dispatch Air Quality Control field inspector to verify emission source",
+        "Cross-check nearby continuous ambient air quality station (AQI / PM2.5) logs",
+        "Advise sensitive groups nearby to avoid direct plume exposure pending inspection"
+      ],
+      "scientificDisclaimer": "Preliminary AI-generated assessment based solely on visual and textual cues. Visual inspection cannot establish chemical contamination, water potability, or exact pollutant concentrations. Laboratory sampling and authorized field verification are required.",
+      "_id": "6ae7558ab56ff21beecf4524",
+      "createdAt": "2026-11-01T15:06:50.188Z",
+      "updatedAt": "2026-11-01T15:06:50.188Z"
+    },
+    {
+      "detectionId": "AID-2026-101",
+      "userId": "6ae75d768552b752b4d432f9",
+      "complaintId": "",
+      "sourceType": "complaint_step2",
+      "imageUrl": "/uploads/eg_1793547638037_a432089a.png",
+      "inputDescription": "Untreated sewage discharge and dead fish observed near Bellandur channel culvert.",
+      "analysisMethod": "gemini_ai",
+      "isReliablyClassified": false,
+      "classifiedCategory": "Unclassified / Non-Environmental",
+      "confidenceLevel": "Unclassified",
+      "confidenceScore": 10,
+      "preliminaryPriority": "Low",
+      "environmentalIndicators": [
+        "Reported citizen claim of untreated discharge and dead fish",
+        "Attached image is a featureless solid green swatch providing no visual evidence"
+      ],
+      "possibleImpact": "If the citizen report of sewage discharge is authentic, it could indicate elevated biological oxygen demand and potential aquatic stress in localized channels.",
+      "riskAssessmentSummary": "The report cannot be reliably verified due to an absence of corroborating visual cues in the submitted image, limiting preliminary triage assessment.",
+      "recommendedActions": [
+        "Request verifiable photo or video documentation from the reporting citizen",
+        "Conduct an on-site physical inspection at the Bellandur channel culvert to confirm reported conditions",
+        "Perform grab sampling for standard basic water quality parameters if active discharge or fish mortality is identified in the field"
+      ],
+      "scientificDisclaimer": "Preliminary AI-generated assessment based solely on visual and textual cues. Visual inspection cannot establish chemical contamination, water potability, or exact pollutant concentrations. Laboratory sampling and authorized field verification are required.",
+      "_id": "6ae75ec28552b752b4d43301",
+      "createdAt": "2026-11-01T15:46:10.294Z",
+      "updatedAt": "2026-11-01T15:46:10.294Z"
+    }
+  ],
+  "hazardAssessments": [],
+  "alerts": [
+    {
+      "alertId": "ALT-2026-01",
+      "title": "Dissolved Oxygen Depletion & Foaming Watch — Bellandur Watershed",
+      "message": "Elevated surface foaming and low dissolved oxygen (2.8 mg/L) recorded near Bellandur Eastern Spillway alongside multiple citizen water hazard reports. Avoid direct contact with spillway runoff while hydrological sampling is underway.",
+      "category": "Water Pollution",
+      "severity": "Warning",
+      "zone": "Bellandur Watershed",
+      "coordinates": {
+        "lat": 12.9304,
+        "lng": 77.6784
+      },
+      "active": true,
+      "recommendedPrecautions": [
+        "Avoid contact with surface froth or untreated channel water along Outer Ring service lanes",
+        "Report new industrial outfall discharges with coordinates via the Citizen Reporting Portal"
+      ],
+      "createdBy": "6ae75530b56ff21beecf44fd",
+      "createdByName": "Dr. Kavitha Nair",
+      "dataOrigin": "demonstration",
+      "_id": "6ae75530b56ff21beecf451f",
+      "createdAt": "2026-11-01T15:05:20.962Z",
+      "updatedAt": "2026-11-01T15:05:20.962Z"
+    },
+    {
+      "alertId": "ALT-2026-02",
+      "title": "Evening Particulate Elevation Advisory — Peenya Industrial Belt",
+      "message": "PM2.5 levels reached 89.2 µg/m³ (AQI 178) coupled with verified open-combustion complaints in Peenya Phase II. Evening enforcement patrols are active.",
+      "category": "Air Pollution",
+      "severity": "Watch",
+      "zone": "Peenya Industrial Belt",
+      "coordinates": {
+        "lat": 13.0285,
+        "lng": 77.5197
+      },
+      "active": true,
+      "recommendedPrecautions": [
+        "Sensitive individuals should limit prolonged outdoor exertion near Phase II industrial corridors after dusk",
+        "Report unauthorized open waste or cable burning immediately"
+      ],
+      "createdBy": "6ae75530b56ff21beecf44fd",
+      "createdByName": "Dr. Kavitha Nair",
+      "dataOrigin": "demonstration",
+      "_id": "6ae75530b56ff21beecf4520",
+      "createdAt": "2026-11-01T15:05:20.964Z",
+      "updatedAt": "2026-11-01T15:05:20.964Z"
+    }
+  ],
+  "tasks": [
+    {
+      "taskId": "TSK-2026-101",
+      "complaintId": "EG-2026-1001",
+      "title": "Conduct grab-sample water testing & inspect upstream Bellandur outfalls",
+      "department": "Watershed & Hydrology Unit",
+      "priority": "Critical",
+      "status": "In Progress",
+      "assignedBy": "6ae75530b56ff21beecf44fd",
+      "assignedByName": "Dr. Kavitha Nair",
+      "dueDate": "2026-11-03",
+      "notes": "Field crew collecting samples at Gate 4 and Eastern Spillway.",
+      "_id": "6ae75530b56ff21beecf4521",
+      "createdAt": "2026-11-01T15:05:20.965Z",
+      "updatedAt": "2026-11-01T15:05:20.965Z"
+    },
+    {
+      "taskId": "TSK-2026-102",
+      "complaintId": "EG-2026-1004",
+      "title": "Evening air quality enforcement inspection at Peenya Phase II",
+      "department": "Air Quality Control Board",
+      "priority": "Critical",
+      "status": "Pending",
+      "assignedBy": "6ae75530b56ff21beecf44fd",
+      "assignedByName": "Dr. Kavitha Nair",
+      "dueDate": "2026-11-04",
+      "notes": "Inspect vacant plots behind Cross Road 7 between 18:00 and 21:30.",
+      "_id": "6ae75530b56ff21beecf4522",
+      "createdAt": "2026-11-01T15:05:20.966Z",
+      "updatedAt": "2026-11-01T15:05:20.966Z"
+    }
+  ],
+  "citizenQueries": [
+    {
+      "queryId": "QRY-2026-01",
+      "citizenId": "6ae75530b56ff21beecf44fe",
+      "citizenName": "Arjun Menon",
+      "citizenEmail": "citizen@ecoguardian.org",
+      "complaintId": "EG-2026-1001",
+      "subject": "Timeline for Bellandur spillway foam containment barriers",
+      "message": "Could the Watershed Unit share when temporary mesh wind-barriers and aerators will be restored along the Eastern Spillway service road?",
+      "adminResponse": "Hydrology team completed initial grab sampling yesterday; temporary containment netting repair is scheduled with the civil maintenance crew this week.",
+      "status": "Responded",
+      "respondedByName": "Dr. Kavitha Nair",
+      "_id": "6ae75530b56ff21beecf4523",
+      "createdAt": "2026-11-01T15:05:20.967Z",
+      "updatedAt": "2026-11-01T15:05:20.967Z"
+    }
+  ],
+  "environmentalReadings": [
+    {
+      "readingId": "ENV-2026-01",
+      "stationId": "STN-BLD-01",
+      "stationName": "Bellandur Spillway Hydro-Air Node",
+      "zone": "Bellandur Watershed",
+      "coordinates": {
+        "lat": 12.9315,
+        "lng": 77.6752
+      },
+      "aqi": 142,
+      "pm25": 64.5,
+      "waterPh": 6.1,
+      "dissolvedOxygenMgL": 2.8,
+      "turbidityNtu": 42,
+      "rainfallMm": 18,
+      "wasteLoadTons": 14.2,
+      "canopyCoverPct": 14,
+      "recordedBy": "6ae75530b56ff21beecf44fd",
+      "dataOrigin": "demonstration",
+      "recordedAt": "2026-10-31T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf451a",
+      "createdAt": "2026-11-01T15:05:20.958Z",
+      "updatedAt": "2026-11-01T15:05:20.958Z"
+    },
+    {
+      "readingId": "ENV-2026-02",
+      "stationId": "STN-PNY-02",
+      "stationName": "Peenya Industrial Ambient Station",
+      "zone": "Peenya Industrial Belt",
+      "coordinates": {
+        "lat": 13.0298,
+        "lng": 77.5178
+      },
+      "aqi": 178,
+      "pm25": 89.2,
+      "waterPh": 6.8,
+      "dissolvedOxygenMgL": 4.9,
+      "turbidityNtu": 19,
+      "rainfallMm": 6,
+      "wasteLoadTons": 11.5,
+      "canopyCoverPct": 11,
+      "recordedBy": "6ae75530b56ff21beecf44fd",
+      "dataOrigin": "demonstration",
+      "recordedAt": "2026-10-31T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf451b",
+      "createdAt": "2026-11-01T15:05:20.960Z",
+      "updatedAt": "2026-11-01T15:05:20.960Z"
+    },
+    {
+      "readingId": "ENV-2026-03",
+      "stationId": "STN-CBN-03",
+      "stationName": "Cubbon Ecological Reference Node",
+      "zone": "Cubbon Canopy Zone",
+      "coordinates": {
+        "lat": 12.9763,
+        "lng": 77.5929
+      },
+      "aqi": 58,
+      "pm25": 19.4,
+      "waterPh": 7.2,
+      "dissolvedOxygenMgL": 7.4,
+      "turbidityNtu": 4.5,
+      "rainfallMm": 12,
+      "wasteLoadTons": 1.8,
+      "canopyCoverPct": 68,
+      "recordedBy": "6ae75530b56ff21beecf44fd",
+      "dataOrigin": "demonstration",
+      "recordedAt": "2026-10-31T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf451c",
+      "createdAt": "2026-11-01T15:05:20.960Z",
+      "updatedAt": "2026-11-01T15:05:20.960Z"
+    },
+    {
+      "readingId": "ENV-2026-04",
+      "stationId": "STN-KRM-04",
+      "stationName": "Koramangala Valley Drain Gauge",
+      "zone": "Koramangala Floodplain",
+      "coordinates": {
+        "lat": 12.9338,
+        "lng": 77.6261
+      },
+      "aqi": 104,
+      "pm25": 41,
+      "waterPh": 6.5,
+      "dissolvedOxygenMgL": 4.1,
+      "turbidityNtu": 29,
+      "rainfallMm": 46,
+      "wasteLoadTons": 8.9,
+      "canopyCoverPct": 26,
+      "recordedBy": "6ae75530b56ff21beecf44fd",
+      "dataOrigin": "demonstration",
+      "recordedAt": "2026-10-31T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf451d",
+      "createdAt": "2026-11-01T15:05:20.961Z",
+      "updatedAt": "2026-11-01T15:05:20.961Z"
+    },
+    {
+      "readingId": "ENV-2026-05",
+      "stationId": "STN-HBL-05",
+      "stationName": "Hebbal Lake Wetland Buoy",
+      "zone": "Hebbal Lake Corridor",
+      "coordinates": {
+        "lat": 13.0445,
+        "lng": 77.5901
+      },
+      "aqi": 86,
+      "pm25": 31.2,
+      "waterPh": 7.1,
+      "dissolvedOxygenMgL": 6.2,
+      "turbidityNtu": 12,
+      "rainfallMm": 15,
+      "wasteLoadTons": 4.4,
+      "canopyCoverPct": 39,
+      "recordedBy": "6ae75530b56ff21beecf44fd",
+      "dataOrigin": "demonstration",
+      "recordedAt": "2026-10-31T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf451e",
+      "createdAt": "2026-11-01T15:05:20.962Z",
+      "updatedAt": "2026-11-01T15:05:20.962Z"
+    }
+  ],
+  "complaintStatusHistory": [
+    {
+      "complaintId": "EG-2026-1001",
+      "previousStatus": "",
+      "newStatus": "Report Submitted",
+      "note": "Initial baseline complaint logged into EcoGuardian registry.",
+      "updatedBy": "6ae75530b56ff21beecf44fe",
+      "updatedByName": "Arjun Menon",
+      "updatedByRole": "citizen",
+      "timestamp": "2026-07-29T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4500",
+      "createdAt": "2026-11-01T15:05:20.939Z",
+      "updatedAt": "2026-11-01T15:05:20.939Z"
+    },
+    {
+      "complaintId": "EG-2026-1001",
+      "previousStatus": "Report Submitted",
+      "newStatus": "Action in Progress",
+      "note": "Assigned to Watershed & Hydrology Unit following preliminary environmental review.",
+      "updatedBy": "6ae75530b56ff21beecf44fd",
+      "updatedByName": "Dr. Kavitha Nair",
+      "updatedByRole": "admin",
+      "timestamp": "2026-07-30T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4501",
+      "createdAt": "2026-11-01T15:05:20.940Z",
+      "updatedAt": "2026-11-01T15:05:20.940Z"
+    },
+    {
+      "complaintId": "EG-2026-1002",
+      "previousStatus": "",
+      "newStatus": "Report Submitted",
+      "note": "Initial baseline complaint logged into EcoGuardian registry.",
+      "updatedBy": "6ae75530b56ff21beecf44fe",
+      "updatedByName": "Arjun Menon",
+      "updatedByRole": "citizen",
+      "timestamp": "2026-08-25T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4503",
+      "createdAt": "2026-11-01T15:05:20.942Z",
+      "updatedAt": "2026-11-01T15:05:20.942Z"
+    },
+    {
+      "complaintId": "EG-2026-1002",
+      "previousStatus": "Report Submitted",
+      "newStatus": "Assigned to Department",
+      "note": "Assigned to Watershed & Hydrology Unit following preliminary environmental review.",
+      "updatedBy": "6ae75530b56ff21beecf44fd",
+      "updatedByName": "Dr. Kavitha Nair",
+      "updatedByRole": "admin",
+      "timestamp": "2026-08-26T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4504",
+      "createdAt": "2026-11-01T15:05:20.943Z",
+      "updatedAt": "2026-11-01T15:05:20.943Z"
+    },
+    {
+      "complaintId": "EG-2026-1003",
+      "previousStatus": "",
+      "newStatus": "Report Submitted",
+      "note": "Initial baseline complaint logged into EcoGuardian registry.",
+      "updatedBy": "6ae75530b56ff21beecf44fe",
+      "updatedByName": "Arjun Menon",
+      "updatedByRole": "citizen",
+      "timestamp": "2026-09-18T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4506",
+      "createdAt": "2026-11-01T15:05:20.946Z",
+      "updatedAt": "2026-11-01T15:05:20.946Z"
+    },
+    {
+      "complaintId": "EG-2026-1003",
+      "previousStatus": "Report Submitted",
+      "newStatus": "Under Review",
+      "note": "Assigned to Municipal Solid Waste Division following preliminary environmental review.",
+      "updatedBy": "6ae75530b56ff21beecf44fd",
+      "updatedByName": "Dr. Kavitha Nair",
+      "updatedByRole": "admin",
+      "timestamp": "2026-09-19T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4507",
+      "createdAt": "2026-11-01T15:05:20.946Z",
+      "updatedAt": "2026-11-01T15:05:20.946Z"
+    },
+    {
+      "complaintId": "EG-2026-1004",
+      "previousStatus": "",
+      "newStatus": "Report Submitted",
+      "note": "Initial baseline complaint logged into EcoGuardian registry.",
+      "updatedBy": "6ae75530b56ff21beecf44fe",
+      "updatedByName": "Arjun Menon",
+      "updatedByRole": "citizen",
+      "timestamp": "2026-09-26T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4509",
+      "createdAt": "2026-11-01T15:05:20.948Z",
+      "updatedAt": "2026-11-01T15:05:20.948Z"
+    },
+    {
+      "complaintId": "EG-2026-1004",
+      "previousStatus": "Report Submitted",
+      "newStatus": "Verified",
+      "note": "Assigned to Air Quality Control Board following preliminary environmental review.",
+      "updatedBy": "6ae75530b56ff21beecf44fd",
+      "updatedByName": "Dr. Kavitha Nair",
+      "updatedByRole": "admin",
+      "timestamp": "2026-09-27T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf450a",
+      "createdAt": "2026-11-01T15:05:20.948Z",
+      "updatedAt": "2026-11-01T15:05:20.948Z"
+    },
+    {
+      "complaintId": "EG-2026-1005",
+      "previousStatus": "",
+      "newStatus": "Report Submitted",
+      "note": "Initial baseline complaint logged into EcoGuardian registry.",
+      "updatedBy": "6ae75530b56ff21beecf44fe",
+      "updatedByName": "Arjun Menon",
+      "updatedByRole": "citizen",
+      "timestamp": "2026-10-11T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf450c",
+      "createdAt": "2026-11-01T15:05:20.950Z",
+      "updatedAt": "2026-11-01T15:05:20.950Z"
+    },
+    {
+      "complaintId": "EG-2026-1005",
+      "previousStatus": "Report Submitted",
+      "newStatus": "Assigned to Department",
+      "note": "Assigned to Air Quality Control Board following preliminary environmental review.",
+      "updatedBy": "6ae75530b56ff21beecf44fd",
+      "updatedByName": "Dr. Kavitha Nair",
+      "updatedByRole": "admin",
+      "timestamp": "2026-10-12T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf450d",
+      "createdAt": "2026-11-01T15:05:20.951Z",
+      "updatedAt": "2026-11-01T15:05:20.951Z"
+    },
+    {
+      "complaintId": "EG-2026-1006",
+      "previousStatus": "",
+      "newStatus": "Report Submitted",
+      "note": "Initial baseline complaint logged into EcoGuardian registry.",
+      "updatedBy": "6ae75530b56ff21beecf44fe",
+      "updatedByName": "Arjun Menon",
+      "updatedByRole": "citizen",
+      "timestamp": "2026-10-17T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf450f",
+      "createdAt": "2026-11-01T15:05:20.952Z",
+      "updatedAt": "2026-11-01T15:05:20.952Z"
+    },
+    {
+      "complaintId": "EG-2026-1006",
+      "previousStatus": "Report Submitted",
+      "newStatus": "Resolved",
+      "note": "Assigned to Forestry & Urban Canopy Dept following preliminary environmental review.",
+      "updatedBy": "6ae75530b56ff21beecf44fd",
+      "updatedByName": "Dr. Kavitha Nair",
+      "updatedByRole": "admin",
+      "timestamp": "2026-10-18T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4510",
+      "createdAt": "2026-11-01T15:05:20.953Z",
+      "updatedAt": "2026-11-01T15:05:20.953Z"
+    },
+    {
+      "complaintId": "EG-2026-1007",
+      "previousStatus": "",
+      "newStatus": "Report Submitted",
+      "note": "Initial baseline complaint logged into EcoGuardian registry.",
+      "updatedBy": "6ae75530b56ff21beecf44fe",
+      "updatedByName": "Arjun Menon",
+      "updatedByRole": "citizen",
+      "timestamp": "2026-10-23T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4512",
+      "createdAt": "2026-11-01T15:05:20.954Z",
+      "updatedAt": "2026-11-01T15:05:20.954Z"
+    },
+    {
+      "complaintId": "EG-2026-1007",
+      "previousStatus": "Report Submitted",
+      "newStatus": "Action in Progress",
+      "note": "Assigned to Stormwater & Flood Response following preliminary environmental review.",
+      "updatedBy": "6ae75530b56ff21beecf44fd",
+      "updatedByName": "Dr. Kavitha Nair",
+      "updatedByRole": "admin",
+      "timestamp": "2026-10-24T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4513",
+      "createdAt": "2026-11-01T15:05:20.954Z",
+      "updatedAt": "2026-11-01T15:05:20.954Z"
+    },
+    {
+      "complaintId": "EG-2026-1008",
+      "previousStatus": "",
+      "newStatus": "Report Submitted",
+      "note": "Initial baseline complaint logged into EcoGuardian registry.",
+      "updatedBy": "6ae75530b56ff21beecf44fe",
+      "updatedByName": "Arjun Menon",
+      "updatedByRole": "citizen",
+      "timestamp": "2026-10-28T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4515",
+      "createdAt": "2026-11-01T15:05:20.956Z",
+      "updatedAt": "2026-11-01T15:05:20.956Z"
+    },
+    {
+      "complaintId": "EG-2026-1008",
+      "previousStatus": "Report Submitted",
+      "newStatus": "Under Review",
+      "note": "Assigned to Stormwater & Flood Response following preliminary environmental review.",
+      "updatedBy": "6ae75530b56ff21beecf44fd",
+      "updatedByName": "Dr. Kavitha Nair",
+      "updatedByRole": "admin",
+      "timestamp": "2026-10-29T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4516",
+      "createdAt": "2026-11-01T15:05:20.956Z",
+      "updatedAt": "2026-11-01T15:05:20.956Z"
+    },
+    {
+      "complaintId": "EG-2026-1009",
+      "previousStatus": "",
+      "newStatus": "Report Submitted",
+      "note": "Initial baseline complaint logged into EcoGuardian registry.",
+      "updatedBy": "6ae75530b56ff21beecf44fe",
+      "updatedByName": "Arjun Menon",
+      "updatedByRole": "citizen",
+      "timestamp": "2026-10-30T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4518",
+      "createdAt": "2026-11-01T15:05:20.957Z",
+      "updatedAt": "2026-11-01T15:05:20.957Z"
+    },
+    {
+      "complaintId": "EG-2026-1009",
+      "previousStatus": "Report Submitted",
+      "newStatus": "Resolved",
+      "note": "Assigned to Municipal Solid Waste Division following preliminary environmental review.",
+      "updatedBy": "6ae75530b56ff21beecf44fd",
+      "updatedByName": "Dr. Kavitha Nair",
+      "updatedByRole": "admin",
+      "timestamp": "2026-10-31T15:05:20.932Z",
+      "_id": "6ae75530b56ff21beecf4519",
+      "createdAt": "2026-11-01T15:05:20.958Z",
+      "updatedAt": "2026-11-01T15:05:20.958Z"
+    }
+  ],
+  "environmentalActions": []
+}

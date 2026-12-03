@@ -1,0 +1,6 @@
+{
+  "name": "EcoGuardian",
+  "description": "AI-Powered Environmental Monitoring and Hazard Management System. Detect Today, Protect Tomorrow.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
